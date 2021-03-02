@@ -28,138 +28,137 @@ Column Name | Data Type | Details
 
 Column Name | Data Type | Details
 ----------- | --------- | -------
-`id`
-`post_id`
-`image_url`
-`created_at`
-`updated_at`
+`id` | integer | not null, primary key
+`post_id` | integer | not null, foreign key
+`image_url` | string | not null
+`created_at` | timestamp | not null, default = CURRENT_TIMESTAMP
+`updated_at` | timestamp | not null, default = CURRENT_TIMESTAMP
 
 ## `Post_Ratings`
 
 Column Name | Data Type | Details
 ----------- | --------- | -------
-`id`
-`user_id`
-`post_id`
-`rating`
-`created_at`
-`updated_at`
+`id` | integer | not null, primary key
+`user_id` | integer | not null, foreign key
+`post_id` | integer | not null, foreign key
+`rating` | integer | not null
+`created_at` | timestamp | not null, default = CURRENT_TIMESTAMP
+`updated_at` | timestamp | not null, default = CURRENT_TIMESTAMP
 
 ## `Post_Tags`
 
 Column Name | Data Type | Details
 ----------- | --------- | -------
-`id`
-`post_id`
-`tag_id`
-`created_at`
-`updated_at`
+`id` | integer | not null, primary key
+`post_id` | integer | not null, foreign key
+`tag_id` | integer | not null, foreign key
+`created_at` | timestamp | not null, default = CURRENT_TIMESTAMP
+`updated_at` | timestamp | not null, default = CURRENT_TIMESTAMP
 
 ## `Tags`
 
 Column Name | Data Type | Details
 ----------- | --------- | -------
-`id`
-`name`
-`description`
-`created_at`
-`updated_at`
+`id` | integer | not null, primary key
+`name` | string | not null, unique
+`description` | string | not null
+`created_at` | timestamp | not null, default = CURRENT_TIMESTAMP
+`updated_at` | timestamp | not null, default = CURRENT_TIMESTAMP
 
 ## `Communities`
 
 Column Name | Data Type | Details
 ----------- | --------- | -------
-`id`
-`name`
-`description`
-`created_at`
-`updated_at`
+`id` | integer | not null, primary key
+`name` | string | not null, unique
+`description` | text | not null
+`created_at` | timestamp | not null, default = CURRENT_TIMESTAMP
+`updated_at` | timestamp | not null, default = CURRENT_TIMESTAMP
 
 ## `Comments`
 
 Column Name | Data Type | Details
 ----------- | --------- | -------
-`id`
-`user_id`
-`parent_id`
-`parent_type_id`
-`body`
-`created_at`
-`updated_at`
+`id` | integer | not null, primary key
+`user_id` | integer | not null, foreign key
+`parent_id` | integer | not null, foreign key
+`parent_type_id` | integer | not null, foreign key
+`body` | text | not null
+`created_at` | timestamp | not null, default = CURRENT_TIMESTAMP
+`updated_at` | timestamp | not null, default = CURRENT_TIMESTAMP
 
 ## `Comment_Ratings`
 
 Column Name | Data Type | Details
 ----------- | --------- | -------
-`id`
-`user_id`
-`comment_id`
-`rating`
-`created_at`
-`updated_at`
+`id` | integer | not null, primary key
+`user_id` | integer | not null, foreign key
+`comment_id` | integer | not null, foreign key
+`rating` | integer | not null
+`created_at` | timestamp | not null, default = CURRENT_TIMESTAMP
+`updated_at` | timestamp | not null, default = CURRENT_TIMESTAMP
 
 ## `Parent_Types`
 
 Column Name | Data Type | Details
 ----------- | --------- | -------
-`id`
-`name`
+`id` | integer | not null, primary key
+`name` | string | not null
 
 ## `Retailers`
 
 Column Name | Data Type | Details
 ----------- | --------- | -------
-`id`
-`name`
-`description`
-`image_url`
-`city`
-`state`
-`created_at`
-`updated_at`
+`id` | integer | not null, primary key
+`name` | string | not null
+`description` | text | not null
+`city` | string | not null
+`state` | string | not null
+`created_at` | timestamp | not null, default = CURRENT_TIMESTAMP
+`updated_at` | timestamp | not null, default = CURRENT_TIMESTAMP
 
 ## `Retailer_Images`
 
 Column Name | Data Type | Details
 ----------- | --------- | -------
-`id`
-`retailer_id`
-`image_url`
-`created_at`
-`updated_at`
+`id` | integer | not null, primary key
+`retailer_id` | integer | not null, foreign key
+`image_url` | string | not null
+`created_at` | timestamp | not null, default = CURRENT_TIMESTAMP
+`updated_at` | timestamp | not null, default = CURRENT_TIMESTAMP
 
 ## `Retailer_Ratings`
 
 Column Name | Data Type | Details
 ----------- | --------- | -------
-`id`
-`user_id`
-`retailer_id`
-`rating`
-`created_at`
-`updated_at`
+`id` | integer | not null, primary key
+`user_id` | integer | not null, foreign key
+`retailer_id` | integer | not null, foreign key
+`rating` | integer | not null
+`created_at` | timestamp | not null, default = CURRENT_TIMESTAMP
+`updated_at` | timestamp | not null, default = CURRENT_TIMESTAMP
 
 ## `Meetups`
 
 Column Name | Data Type | Details
 ----------- | --------- | -------
-`id`
-`user_id`
-`name`
-`description`
-`city`
-`state`
-`date`
-`created_at`
-`updated_at`
+`id` | integer | not null, primary key
+`user_id` | integer | not null, foreign key
+`name` | string | not null
+`description` | text | not null
+`city` | string | not null
+`state` | string | not null
+`date` | datetime | not null
+`created_at` | timestamp | not null, default = CURRENT_TIMESTAMP
+`updated_at` | timestamp | not null, default = CURRENT_TIMESTAMP
 
 ## `Messages`
 
 Column Name | Data Type | Details
 ----------- | --------- | -------
-`id`
-`sender_id`
-`recipient_id`
-`body`
-`created_at`
-`updated_at`
+`id` | integer | not null, primary key
+`sender_id` | integer | not null, foreign key
+`recipient_id` | integer | not null, foreign key
+`body` | string | not null
+`created_at` | timestamp | not null, default = CURRENT_TIMESTAMP
+`updated_at` | timestamp | not null, default = CURRENT_TIMESTAMP
