@@ -62,6 +62,22 @@
 <details open>
 <summary><b>[[Database Schema]]</b></summary>
 
+* [Users](https://github.com/Lazytangent/Qwerkey/wiki/Database-Schema#users)
+* [Posts](https://github.com/Lazytangent/Qwerkey/wiki/Database-Schema#posts)
+* [Post Images](https://github.com/Lazytangent/Qwerkey/wiki/Database-Schema#post_images)
+* [Post Ratings](https://github.com/Lazytangent/Qwerkey/wiki/Database-Schema#post_ratings)
+* [Post Tags](https://github.com/Lazytangent/Qwerkey/wiki/Database-Schema#post_tags)
+* [Tags](https://github.com/Lazytangent/Qwerkey/wiki/Database-Schema#tags)
+* [Communities](https://github.com/Lazytangent/Qwerkey/wiki/Database-Schema#communities)
+* [Comments](https://github.com/Lazytangent/Qwerkey/wiki/Database-Schema#comments)
+* [Comment Ratings](https://github.com/Lazytangent/Qwerkey/wiki/Database-Schema#comment_ratings)
+* [Parent Types](https://github.com/Lazytangent/Qwerkey/wiki/Database-Schema#parent_types)
+* [Retailers](https://github.com/Lazytangent/Qwerkey/wiki/Database-Schema#retailers)
+* [Retailer Images](https://github.com/Lazytangent/Qwerkey/wiki/Database-Schema#retailer_images)
+* [Retailer Ratings](https://github.com/Lazytangent/Qwerkey/wiki/Database-Schema#retailer_ratings)
+* [Meetups](https://github.com/Lazytangent/Qwerkey/wiki/Database-Schema#meetups)
+* [Messages](https://github.com/Lazytangent/Qwerkey/wiki/Database-Schema#messages)
+
 </details>
 
 <details open>
