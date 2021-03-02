@@ -1,17 +1,39 @@
 # User Auth
 
-## Register
+## Sign Up
 ### As an unauthorized user, I want to be able to create an account, so that I can use the application's services.
 ### Questions
 
 * Will the user enter a username and an email to signup?
+    * The user will enter both a username and an email to signup.
 * Will we confirm their password during signup?
+    * The user will be required to confirm their password during signup.
 * What routes should we use for signup?
+    * There will be no dedicated route for signup; we will use a modal that is accessible through the navbar.
 * Where should the user be redirected after signup?
+    * The user will be redirected to whatever page they came from.
 * What happens if the user with the username or email already exists?
+    * The user will be shown an error in the form notifying them that the username and/or email they have provided has already been used by another account.
 * What happens if the user enters the wrong password confirmation?
+    * The user will be notified that their password fields do not match.
 
 ### Acceptance Criteria
+
+1. **Given** that I'm a user who has not signed up yet and
+    * **When** I click on the `Sign Up` button in the NavBar
+    * **Then** there will be a form that pops up with an email, username, and two password fields with a "Sign Up" button to submit the form
+2. **Given** that I'm a user trying to make an account,
+    * **When** I try to fill out the form with an email or username that already exists with valid password fields and press Enter or press the "Sign Up" button
+    * **Then** I will see an error message notifying me that `A User with that username already exists` and/or `A User with that email already exists`
+3. **Given** that I'm a user trying to make an account,
+    * **When** I try to fill out the form with a password shorter than 6 characters and press Enter or press the "Sign Up" button,
+    * **Then** I will see an error message notifying me that my `Password must be at least 6 characters long.`
+4. **Given** that I'm a user trying to make an account,
+    * **When** I try to fill out the form with a valid email, username, and password fields and press Enter or press the "Sign Up" button,
+    * **Then** I will be redirected to the last page I was on, now authenticated.
+5. **Given** that I'm a user that just signed up
+    * **When** I refresh the any page in the site
+    * **Then** I will still be logged in.
 
 ## Login
 ### As an unauthorized user, I want to be able to login to the website via a form, so that I can create, read, updated, and delete content from my account.
