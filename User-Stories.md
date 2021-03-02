@@ -79,13 +79,24 @@
 
 ### Acceptance Criteria
 
+1. **Given** that I'm a logged-in user and
+    * **When** I'm on any route
+    * **Then** I should be able to access the Logout button in the NavBar and log out of my account.
+2. **Given** that I'm a logged-in user and
+    * **When** I click the `Log out` button
+    * **Then** I will be redirected back to the `/` page.
+
 ## Demo User
 ### As an unauthorized user, I want to be able to demo the functionality of Qwerkey with a Demo User account, so that I can access and use Qwerkey without having to create an account or log in with a preexisting account,
 ### Questions
 
 * Where can a user login as a Demo User?
+    * A user can login as a Demo User in both the Login and Sign Up modals.
 * What functionality should the Demo User be able to accomplish?
+    * A Demo User will be able to view all content including the forms, but will not be able to submit new content (posts, comments, and reviews).
+    * There will be seed data that represents what it would look like if the Demo User could make posts, comments, and reviews.
 * What functionality should be restricted for real users only?
+    * Only real users will be able to make posts, comments, and retailer reviews.
 
 ### Acceptance Criteria
 
