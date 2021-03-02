@@ -35,10 +35,7 @@
 <details open>
 <summary><b>[[User Stories]]</b></summary>
 
-* [Register](https://github.com/Lazytangent/Qwerkey/wiki/User-Stories#register)
-* [Login](https://github.com/Lazytangent/Qwerkey/wiki/User-Stories#login)
-* [Logout](https://github.com/Lazytangent/Qwerkey/wiki/User-Stories#logout)
-* [Demo User](https://github.com/Lazytangent/Qwerkey/wiki/User-Stories#demo-user)
+* [User Autbh](https://github.com/Lazytangent/Qwerkey/wiki/User-Stories#user-auth)
 * [Posts](https://github.com/Lazytangent/Qwerkey/wiki/User-Stories#posts)
 * [Comments](https://github.com/Lazytangent/Qwerkey/wiki/User-Stories#comments)
 * [Retailers](https://github.com/Lazytangent/Qwerkey/wiki/User-Stories#retailers)
