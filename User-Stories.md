@@ -73,7 +73,7 @@
 
 ### Acceptance Criteria
 
-## Retailer Reviews
+# Retailer Reviews
 ## Create
 ### As an unauthorized user, I want to be able to create an account, so that I can use the application's services.
 ### Questions
@@ -98,7 +98,7 @@
 
 ### Acceptance Criteria
 
-## Search
+# Search
 ### As an unauthorized user, I want to be able to create an account, so that I can use the application's services.
 ### Questions
 
