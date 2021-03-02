@@ -191,7 +191,7 @@
     * **Then** I will see a Delete button.
 2. **Given** that I am an authenticated user,
     * **When** I click on a Delete button for one of my posts,
-    * **Then** I will see a confirmation modal pop up requesting that either confirm my delete of the post or cancel the deletion.
+    * **Then** I will see a confirmation modal pop up requesting that I either confirm my delete of the post or cancel the deletion.
 3. **Given** that I am an authenticated user,
     * **When** I confirm 'Yes' on the delete confirmation modal,
     * **Then** I will be redirected to the community page that the post was associated with.
@@ -273,10 +273,26 @@
 ### Questions
 
 * How will users be able to delete their comments?
+    * Users will have access to a Delete button on comments that they're written that opens a modal with a Delete Comment Confirmation.
 * What will happen to the comment after deletion?
+    * The comment will display `[Deleted]` where the original content was.
 * What will happen to the comments on that comment after deletion?
+    * Comments that are descendants of the deleted comment will still exist.
 
 ### Acceptance Criteria
+
+1. **Given** that I am an authenticated user,
+    * **When** I am on a post's page with my comments
+    * **Then** I will see a Delete button on my comments.
+2. **Given** that I am an authenticated user,
+    * **When** I click the Delete button for one of my comments,
+    * **Then** I will see a confirmation modal pop up requesting that I either confirm my delete of the comment or cancel the deletion.
+3. **Given** that I am an authenticated user,
+    * **When** I confirm 'Yes' on the delete confirmation modal,
+    * **Then** I will see that my comment's body has been changed to `[Deleted]`.
+4. **Given** that I am an authenticated user,
+    * **When** I confirm 'No' on the delete confirmation modal,
+    * **Then** I will see the modal close and I will remain on the current post's page.
 
 # Retailer Reviews
 
