@@ -93,10 +93,10 @@
 * Where can a user login as a Demo User?
     * A user can login as a Demo User in both the Login and Sign Up modals.
 * What functionality should the Demo User be able to accomplish?
-    * A Demo User will be able to view all content including the forms, but will not be able to submit new content (posts, comments, and reviews).
-    * There will be seed data that represents what it would look like if the Demo User could make posts, comments, and reviews.
+    * A Demo User will be able to view all content including the forms, but will not be able to submit new content (posts, comments, and ratings).
+    * There will be seed data that represents what it would look like if the Demo User could make posts, comments, and ratings.
 * What functionality should be restricted for real users only?
-    * Only real users will be able to make posts, comments, and retailer reviews.
+    * Only real users will be able to make posts, comments, and retailer ratings.
 
 ### Acceptance Criteria
 
@@ -314,17 +314,17 @@
 ### Acceptance Criteria
 
 1. **Given** that I am an authenticated user,
-    * **When** I am on a retailer's page that has my ratings
-    * **Then** I will see an Edit button by my review.
+    * **When** I am on a retailer's page
+    * **Then** I will see a Rate this Retailer button
 2. **Given** that I am an authenticated user,
-    * **When** I click on the Edit button
-    * **Then** I will see a Modal pop up allowing me to update my rating.
+    * **When** I click on the Rate this Retailer button
+    * **Then** I will see a Modal pop up allowing me to create a new rating.
 3. **Given** that I am an authenticated user,
-    * **When** I submit the Edit Rating form with a valid rating
-    * **Then** I will see my updated rating on the retailer's page.
+    * **When** I submit the form with a valid rating,
+    * **Then** I will see my rating on the retailer's page.
 4. **Given** that I am an authenticated user,
-    * **When** I submit the Edit Rating form with an invalid rating
-    * **Then** I will see errors notifying me that my submission doesn't meet the requirements.
+    * **When** I submit the form without a valid rating,
+    * **Then** I will see errors notifying me that my submission did not meet the requirements.
 
 ## Read
 ### As an authorized user, I want to be able to be able to read all ratings about retailers, so that I can find new ideas.
@@ -350,31 +350,74 @@
 * How will users update their ratings?
     * Users will be able to update
 * What fields will be required?
+    * Only a rating will be required.
 * What other fields will be available?
-* Where should the user be redirected upon a successful form submission and review update?
+    * No other fields will be available.
+* Where should the user be redirected upon a successful form submission and rating update?
+    * The user will stay on the retailer's page and see that their rating has been updated.
 * What will happen if the form submission doesn't meet the requirements?
+    * The form will render the errors notifying the user that their submission doesn't meet the requirements.
 
 ### Acceptance Criteria
+
+1. **Given** that I am an authenticated user,
+    * **When** I am on a retailer's page that has my ratings
+    * **Then** I will see an Edit button by my ratings.
+2. **Given** that I am an authenticated user,
+    * **When** I click on the Edit button
+    * **Then** I will see a Modal pop up allowing me to update my rating.
+3. **Given** that I am an authenticated user,
+    * **When** I submit the Edit Rating form with a valid rating
+    * **Then** I will see my updated rating on the retailer's page.
+4. **Given** that I am an authenticated user,
+    * **When** I submit the Edit Rating form with an invalid rating
+    * **Then** I will see errors notifying me that my submission doesn't meet the requirements.
 
 ## Delete
 ### As an authorized user, I want to be able to be able to delete my ratings about retailers, so that I can reflect my current ideas with everyone else.
 ### Questions
 
 * How will users be able to delete their ratings?
-* What will happen to the review after deletion?
+    * Users can delete their rating with a Delete button on their rating.
+* What will happen to the rating after deletion?
+    * The row for the rating will be deleted from the table and will not count towards the retailer's ratings.
 
 ### Acceptance Criteria
+
+1. **Given** that I am an authenticated user,
+    * **When** I am on a retailer's page that has my ratings
+    * **Then** I will see a Delete button by my rating.
+2. **Given** that I am an authenticated user,
+    * **When** I click on the Delete button
+    * **Then** I will see a Delete Confirmation modal with options to delete the rating or not.
+3. **Given** that I am an authenticated user,
+    * **When** I confirm 'Yes' on the delete confirmation modal,
+    * **Then** I will see that my rating has been deleted.
+4. **Given** that I am an authenticated user,
+    * **When** I confirm 'No' on the delete confirmation modal,
+    * **Then** I will see the modal close and I will remain the current retailer's page.
 
 # Search
 ### As an unauthorized user, I want to be able to search for content that may or may not exist on that app, so that I can try to find what I'm looking for.
 ### Questions
 
 * How will users be able to search?
+    * Users can search through a search field in the navbar.
 * What fields will the search term be looking through?
+    * The search will look through Post titles and bodies, Comment bodies, and Retailer names and descriptions.
 * How can users narrow their search?
+    * Users can choose an option in a dropdown that will filter the results by only looking through a specific field marked by the dropdown.
 * Will there be a separate search results page?
+    * Yes, after submitting a search, the results will render on a different page.
 
 ### Acceptance Criteria
+
+1. **Given** that I am an authenticated user,
+    * **When** I search for a keyword without any filter,
+    * **Then** I will see a search results page that shows all posts, comments, and retailers that include my keyword somewhere.
+2. **Given** that I am an authenticated user,
+    * **When** I search for a keyword with a filter,
+    * **Then** I will see a search results page that shows all the results with my keyword matching what I selected in the dropdown to narrow the results.
 
 ---
 
@@ -680,7 +723,7 @@
 
 * How will users delete their retailers?
 * What will happen to that retailer?
-* What will happen to the retailer reviews associated to that retailer?
+* What will happen to the retailer ratings associated to that retailer?
 
 ### Acceptance Criteria
 
