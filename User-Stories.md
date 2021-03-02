@@ -106,18 +106,180 @@
 
 ---
 
-## Bonus
+# Bonus
 
-## Communities
+# Communities
+## Create
+### As an unauthorized user, I want to be able to create an account, so that I can use the application's services.
+### Questions
 
-## Tags
+### Acceptance Criteria
 
-## Post Ratings
+## Create
+### As an unauthorized user, I want to be able to create an account, so that I can use the application's services.
+### Questions
 
-## Comment Ratings
+### Acceptance Criteria
 
-## Meetups
+## Create
+### As an unauthorized user, I want to be able to create an account, so that I can use the application's services.
+### Questions
 
-## Messages
+### Acceptance Criteria
 
-## Retailers
+## Create
+### As an unauthorized user, I want to be able to create an account, so that I can use the application's services.
+### Questions
+
+### Acceptance Criteria
+
+# Tags
+## Create
+### As an unauthorized user, I want to be able to create an account, so that I can use the application's services.
+### Questions
+
+### Acceptance Criteria
+
+## Create
+### As an unauthorized user, I want to be able to create an account, so that I can use the application's services.
+### Questions
+
+### Acceptance Criteria
+
+## Create
+### As an unauthorized user, I want to be able to create an account, so that I can use the application's services.
+### Questions
+
+### Acceptance Criteria
+
+## Create
+### As an unauthorized user, I want to be able to create an account, so that I can use the application's services.
+### Questions
+
+### Acceptance Criteria
+
+# Post Ratings
+## Create
+### As an unauthorized user, I want to be able to create an account, so that I can use the application's services.
+### Questions
+
+### Acceptance Criteria
+
+## Create
+### As an unauthorized user, I want to be able to create an account, so that I can use the application's services.
+### Questions
+
+### Acceptance Criteria
+
+## Create
+### As an unauthorized user, I want to be able to create an account, so that I can use the application's services.
+### Questions
+
+### Acceptance Criteria
+
+## Create
+### As an unauthorized user, I want to be able to create an account, so that I can use the application's services.
+### Questions
+
+### Acceptance Criteria
+
+# Comment Ratings
+## Create
+### As an unauthorized user, I want to be able to create an account, so that I can use the application's services.
+### Questions
+
+### Acceptance Criteria
+
+## Create
+### As an unauthorized user, I want to be able to create an account, so that I can use the application's services.
+### Questions
+
+### Acceptance Criteria
+
+## Create
+### As an unauthorized user, I want to be able to create an account, so that I can use the application's services.
+### Questions
+
+### Acceptance Criteria
+
+## Create
+### As an unauthorized user, I want to be able to create an account, so that I can use the application's services.
+### Questions
+
+### Acceptance Criteria
+
+# Meetups
+## Create
+### As an unauthorized user, I want to be able to create an account, so that I can use the application's services.
+### Questions
+
+### Acceptance Criteria
+
+## Create
+### As an unauthorized user, I want to be able to create an account, so that I can use the application's services.
+### Questions
+
+### Acceptance Criteria
+
+## Create
+### As an unauthorized user, I want to be able to create an account, so that I can use the application's services.
+### Questions
+
+### Acceptance Criteria
+
+## Create
+### As an unauthorized user, I want to be able to create an account, so that I can use the application's services.
+### Questions
+
+### Acceptance Criteria
+
+# Messages
+## Create
+### As an unauthorized user, I want to be able to create an account, so that I can use the application's services.
+### Questions
+
+### Acceptance Criteria
+
+## Create
+### As an unauthorized user, I want to be able to create an account, so that I can use the application's services.
+### Questions
+
+### Acceptance Criteria
+
+## Create
+### As an unauthorized user, I want to be able to create an account, so that I can use the application's services.
+### Questions
+
+### Acceptance Criteria
+
+## Create
+### As an unauthorized user, I want to be able to create an account, so that I can use the application's services.
+### Questions
+
+### Acceptance Criteria
+
+# Retailers
+## Create
+### As an unauthorized user, I want to be able to create an account, so that I can use the application's services.
+### Questions
+
+### Acceptance Criteria
+
+## Create
+### As an unauthorized user, I want to be able to create an account, so that I can use the application's services.
+### Questions
+
+### Acceptance Criteria
+
+## Create
+### As an unauthorized user, I want to be able to create an account, so that I can use the application's services.
+### Questions
+
+### Acceptance Criteria
+
+## Create
+### As an unauthorized user, I want to be able to create an account, so that I can use the application's services.
+### Questions
+
+### Acceptance Criteria
+
