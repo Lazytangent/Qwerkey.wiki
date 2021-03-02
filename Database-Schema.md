@@ -43,8 +43,6 @@ Column Name | Data Type | Details
 
 * Column `user_id` references Users table
 * Column `community_id` references Communities table
-
-
 * Posts have a Many to One relationship with Users
 * Posts have a Many to Many relationship with Users through Comments
 * Posts have a One to Many relationship with Comments
@@ -68,7 +66,6 @@ Column Name | Data Type | Details
 `updated_at` | timestamp | not null, default = CURRENT_TIMESTAMP
 
 * Column `post_id` references Posts table
-
 * Post Images have a Many to One relationship with Posts
 
 ## `Post_Ratings`
@@ -84,7 +81,6 @@ Column Name | Data Type | Details
 
 * Column `user_id` references Users table
 * Column `post_id` references Posts table
-
 * Post Ratings have a Many to One relationship with Users
 * Post Ratings have a Many to One relationship with Posts
 
@@ -100,7 +96,6 @@ Column Name | Data Type | Details
 
 * Column `post_id` references Posts table
 * Column `tag_id` references Tags table
-
 * Post Tags have a Many to One relationship with Posts
 * Post Tags have a Many to One relationship with Tags
 
@@ -138,7 +133,6 @@ Column Name | Data Type | Details
 
 * Column `user_id` references Users table
 * Column `post_id` references Posts table
-
 * Saved Posts have a Many to One relationship with Users
 * Saved Posts have a Many to One relationship with Posts
 
@@ -157,7 +151,6 @@ Column Name | Data Type | Details
 * Column `user_id` references Users table
 * Column `parent_id` references Comments table or Posts table
 * Column `parent_type_id` references Parent Types table
-
 * Comments have a Many to One relationship with Users
 * Comments have a Many to One relationship with Posts
 * Comments have a Many to Many relationship with Users through Comment Ratings
@@ -179,7 +172,6 @@ Column Name | Data Type | Details
 
 * Column `user_id` references Users table
 * Column `comment_id` references Comments table
-
 * Comment Ratings have a Many to One relationship with Users
 * Comment Ratings have a Many to One relationship with Comments
 
@@ -202,7 +194,6 @@ Column Name | Data Type | Details
 
 * Column `user_id` references Users table
 * Column `comment_id` references Comments table
-
 * Saved Comments have a Many to One relationship with Users
 * Saved Comments have a Many to One relationship with Comments
 
@@ -220,7 +211,6 @@ Column Name | Data Type | Details
 `updated_at` | timestamp | not null, default = CURRENT_TIMESTAMP
 
 * Column `user_id` references Users table
-
 * Retailers have a Many to One relationship with Users
 * Retailers have a Many to Many relationship with Users through Retailer Ratings
 * Retailers have a One to Many relationship with Retailer Images
@@ -236,7 +226,6 @@ Column Name | Data Type | Details
 `updated_at` | timestamp | not null, default = CURRENT_TIMESTAMP
 
 * Column `retailer_id` references Retailers table
-
 * Retailer Images have a Many to One relationship with Retailers
 
 ## `Retailer_Ratings`
@@ -252,7 +241,6 @@ Column Name | Data Type | Details
 
 * Column `user_id` references Users table
 * Column `retailer_id` references Retailers table
-
 * Retailer Ratings have a Many to One relationship with Users
 * Retailer Ratings have a Many to One relationship with Retailers
 
@@ -271,7 +259,6 @@ Column Name | Data Type | Details
 `updated_at` | timestamp | not null, default = CURRENT_TIMESTAMP
 
 * Column `user_id` references Users table
-
 * Meetups have a Many to One relationship with Users
 
 ## `Messages`
@@ -287,5 +274,4 @@ Column Name | Data Type | Details
 
 * Column `sender_id` references Users table
 * Column `recipient_id` references Users table
-
 * Messages have a Many to One relationship with Users
