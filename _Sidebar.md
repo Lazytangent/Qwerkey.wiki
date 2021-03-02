@@ -35,7 +35,7 @@
 <details open>
 <summary><b>[[User Stories]]</b></summary>
 
-* [User Autbh](https://github.com/Lazytangent/Qwerkey/wiki/User-Stories#user-auth)
+* [User Auth](https://github.com/Lazytangent/Qwerkey/wiki/User-Stories#user-auth)
 * [Posts](https://github.com/Lazytangent/Qwerkey/wiki/User-Stories#posts)
 * [Comments](https://github.com/Lazytangent/Qwerkey/wiki/User-Stories#comments)
 * [Retailer Reviews](https://github.com/Lazytangent/Qwerkey/wiki/User-Stories#retailer-reviews)
