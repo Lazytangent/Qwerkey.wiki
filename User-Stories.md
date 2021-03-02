@@ -206,18 +206,31 @@
 ### Questions
 
 * How will users create new comments?
+    * Users will have access to a form on the post's page where users can comment.
 * What fields will be required?
+    * Only the body field will be required.
 * What other fields will be available?
+    * There will be no other fields available.
 * Where should the user be redirected upon a successful form submission and comment creation?
+    * The user will stay on the page and see their comment appear as a new comment on the post.
 * What will happen if the form submission doesn't meet the requirements?
+    * The form will render errors notifying the user that their comment submission doesn't meet the requirements.
 
 ### Acceptance Criteria
+
+1. **Given** that I am an authenticated user,
+    * **When** I am on a post's page,
+    * **Then** I will see a form right below the post's content that will allow me to create a comment attached to the post.
+2. **Given** that I am an authenticated user,
+    * **When** I am on a post's page with preexisting comments,
+    * **Then** I can click `Reply` on a comment to create a comment that is a child of the preexisting comment.
 
 ## Read
 ### As an authorized user, I want to be able to be able to read all comments, so that I can find new ideas.
 ### Questions
 
 * How will comments show up?
+    * Comments will show up on the post's page that they correspond to.
 
 ### Acceptance Criteria
 
