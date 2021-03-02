@@ -251,7 +251,7 @@
 ### Acceptance Criteria
 
 ## Read
-### As an authorized user, I want to be able to be able to read all messsages that I have sent or that have been sent to me, so that I can be updated.
+### As an authorized user, I want to be able to be able to read all messages that I have sent or that have been sent to me, so that I can be updated.
 ### Questions
 
 ### Acceptance Criteria
