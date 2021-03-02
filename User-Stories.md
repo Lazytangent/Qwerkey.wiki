@@ -234,17 +234,39 @@
 
 ### Acceptance Criteria
 
+1. **Given** that I am a user,
+    * **When** I am on a post's page,
+    * **Then** I will see the first 7 comment threads associated with the post.
+
 ## Update
 ### As an authorized user, I want to be able to be able to update my comments, so that I can share my updated ideas with everyone else.
 ### Questions
 
 * How will users update their comments?
+    * Users will have access to an Edit button on comments that they've written that opens a modal with an Edit Comment form.
 * What fields will be required?
+    * Only the body field will be required.
 * What other fields will be available?
+    * There will be no other fields available.
 * Where should the user be redirected upon a successful form submission and comment update?
+    * The user will stay on the page and see their comment appear as a new comment on the post.
 * What will happen if the form submission doesn't meet the requirements?
+    * The form will render errors notifying the user that their comment submission doesn't meet the requirements.
 
 ### Acceptance Criteria
+
+1. **Given** that I am an authenticated user,
+    * **When** I am on a post's page with my comments,
+    * **Then** I will see an Edit button on my comments.
+2. **Given** that I am an authenticated user,
+    * **When** I click on the Edit comment button,
+    * **Then** I will see an Edit Comment form that is prepopulated with the correct information.
+3. **Given** that I am an authenticated user,
+    * **When** I submit the Edit Comment form with valid fields,
+    * **Then** I will see the updated comment on the page.
+4. **Given** that I am an authenticated user,
+    * **When** I submit the form without the proper fields filled
+    * **Then** I will see errors notifying me that my submission doesn't meet the requirements.
 
 ## Delete
 ### As an authorized user, I want to be able to be able to delete my comments, so that I can reflect my current ideas with everyone else.
