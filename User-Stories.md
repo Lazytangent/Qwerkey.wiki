@@ -177,10 +177,27 @@
 ### Questions
 
 * How will users be able to delete their posts?
+    * Users will have access to a Delete button on their posts' pages that renders a confirmation modal.
 * What will happen to the post after deletion?
+    * The post will still display, but with `[Deleted]` where the content would be.
 * What will happen to the comments on that post after deletion?
+    * The comments will still stay, and only the post will have been updated.
+    * This way the comments that people have found noteworthy to be saved won't be removed and can still be referenced.
 
 ### Acceptance Criteria
+
+1. **Given** that I am an authenticated user,
+    * **When** I am on a post's page that I created,
+    * **Then** I will see a Delete button.
+2. **Given** that I am an authenticated user,
+    * **When** I click on a Delete button for one of my posts,
+    * **Then** I will see a confirmation modal pop up requesting that either confirm my delete of the post or cancel the deletion.
+3. **Given** that I am an authenticated user,
+    * **When** I confirm 'Yes' on the delete confirmation modal,
+    * **Then** I will be redirected to the community page that the post was associated with.
+4. **Given** that I am an authenticated user,
+    * **When** I confirm 'No' on the delete confirmation modal,
+    * **Then** I will see the modal close and I will remain on my post's page.
 
 # Comments
 
