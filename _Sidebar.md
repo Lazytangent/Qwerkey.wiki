@@ -38,7 +38,7 @@
 * [User Autbh](https://github.com/Lazytangent/Qwerkey/wiki/User-Stories#user-auth)
 * [Posts](https://github.com/Lazytangent/Qwerkey/wiki/User-Stories#posts)
 * [Comments](https://github.com/Lazytangent/Qwerkey/wiki/User-Stories#comments)
-* [Retailers](https://github.com/Lazytangent/Qwerkey/wiki/User-Stories#retailers)
+* [Retailer Reviews](https://github.com/Lazytangent/Qwerkey/wiki/User-Stories#retailer-reviews)
 * [Search](https://github.com/Lazytangent/Qwerkey/wiki/User-Stories#search)
 
 <details close>
