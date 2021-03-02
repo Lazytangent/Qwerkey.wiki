@@ -10,6 +10,26 @@
 <details open>
 <summary><b>[[MVP Features List]]</b></summary>
 
+1. [Hosting on Heroku](https://github.com/Lazytangent/Qwerkey/wiki#1-hosting-on-heroku)
+2. [New Account Creation](https://github.com/Lazytangent/Qwerkey/wiki#2-new-account-creation-login-and-demo-login)
+3. [Posts](https://github.com/Lazytangent/Qwerkey/wiki#3-posts)
+4. [Comments](https://github.com/Lazytangent/Qwerkey/wiki#4-comments)
+5. [Retailer Reviews](https://github.com/Lazytangent/Qwerkey/wiki#5-retailer-reviews)
+6. [Search](https://github.com/Lazytangent/Qwerkey/wiki#6-search)
+
+<details close>
+<summary><b><a href="https://github.com/Lazytangent/Qwerkey/wiki#bonus">Bonus</a></b></summary>
+
+1. [Communities](https://github.com/Lazytangent/Qwerkey/wiki#1-communities)
+2. [Tags](https://github.com/Lazytangent/Qwerkey/wiki#2-tags)
+3. [Post Ratings](https://github.com/Lazytangent/Qwerkey/wiki#3-post-ratings)
+4. [Comment Ratings](https://github.com/Lazytangent/Qwerkey/wiki#4-comment-ratings)
+5. [Meetups](https://github.com/Lazytangent/Qwerkey/wiki#5-meetups)
+6. [Messages](https://github.com/Lazytangent/Qwerkey/wiki#6-messages)
+7. [Retailers](https://github.com/Lazytangent/Qwerkey/wiki#7-retailers)
+
+</details>
+
 </details>
 
 <details open>
