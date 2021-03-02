@@ -183,7 +183,8 @@ Column Name | Data Type | Details
 * Column `user_id` references Users table
 
 * Retailers have a Many to One relationship with Users
-* Retailers have a Many to Many relationshiop with Users through Retailer Ratings
+* Retailers have a Many to Many relationship with Users through Retailer Ratings
+* Retailers have a One to Many relationship with Retailer Images
 
 ## `Retailer_Images`
 
@@ -195,6 +196,10 @@ Column Name | Data Type | Details
 `created_at` | timestamp | not null, default = CURRENT_TIMESTAMP
 `updated_at` | timestamp | not null, default = CURRENT_TIMESTAMP
 
+* Column `retailer_id` references Retailers table
+
+* Retailer Images have a Many to One relationship with Retailers
+
 ## `Retailer_Ratings`
 
 Column Name | Data Type | Details
@@ -205,6 +210,12 @@ Column Name | Data Type | Details
 `rating` | integer | not null
 `created_at` | timestamp | not null, default = CURRENT_TIMESTAMP
 `updated_at` | timestamp | not null, default = CURRENT_TIMESTAMP
+
+* Column `user_id` references Users table
+* Column `retailer_id` references Retailers table
+
+* Retailer Ratings have a Many to One relationship with Users
+* Retailer Ratings have a Many to One relationship with Retailers
 
 ## `Meetups`
 
@@ -220,6 +231,10 @@ Column Name | Data Type | Details
 `created_at` | timestamp | not null, default = CURRENT_TIMESTAMP
 `updated_at` | timestamp | not null, default = CURRENT_TIMESTAMP
 
+* Column `user_id` references Users table
+
+* Meetups have a Many to One relationship with Users
+
 ## `Messages`
 
 Column Name | Data Type | Details
@@ -230,3 +245,8 @@ Column Name | Data Type | Details
 `body` | string | not null
 `created_at` | timestamp | not null, default = CURRENT_TIMESTAMP
 `updated_at` | timestamp | not null, default = CURRENT_TIMESTAMP
+
+* Column `sender_id` references Users table
+* Column `recipient_id` references Users table
+
+* Messages have a Many to One relationship with Users
