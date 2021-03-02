@@ -105,6 +105,8 @@ Column Name | Data Type | Details
 `created_at` | timestamp | not null, default = CURRENT_TIMESTAMP
 `updated_at` | timestamp | not null, default = CURRENT_TIMESTAMP
 
+* Tags have a Many to Many relationship with Posts
+
 ## `Communities`
 
 Column Name | Data Type | Details
@@ -114,6 +116,8 @@ Column Name | Data Type | Details
 `description` | text | not null
 `created_at` | timestamp | not null, default = CURRENT_TIMESTAMP
 `updated_at` | timestamp | not null, default = CURRENT_TIMESTAMP
+
+* Communities have a Many to Many relationship with Posts
 
 ## `Comments`
 
@@ -127,6 +131,16 @@ Column Name | Data Type | Details
 `created_at` | timestamp | not null, default = CURRENT_TIMESTAMP
 `updated_at` | timestamp | not null, default = CURRENT_TIMESTAMP
 
+* Column `user_id` references Users table
+* Column `parent_id` references Comments table or Posts table
+* Column `parent_type_id` references Parent Types table
+
+* Comments have a Many to One relationship with Users
+* Comments have a Many to One relationship with Posts
+* Comments have a Many to Many relationship with Users through Comment Ratings
+* Comments have a One to Many relationship with Comment Ratings
+* Comments have a Many to One relationship with Parent Types
+
 ## `Comment_Ratings`
 
 Column Name | Data Type | Details
@@ -138,6 +152,12 @@ Column Name | Data Type | Details
 `created_at` | timestamp | not null, default = CURRENT_TIMESTAMP
 `updated_at` | timestamp | not null, default = CURRENT_TIMESTAMP
 
+* Column `user_id` references Users table
+* Column `comment_id` references Comments table
+
+* Comment Ratings have a Many to One relationship with Users
+* Comment Ratings have a Many to One relationship with Comments
+
 ## `Parent_Types`
 
 Column Name | Data Type | Details
@@ -145,17 +165,25 @@ Column Name | Data Type | Details
 `id` | integer | not null, primary key
 `name` | string | not null
 
+* Parent Types have a One to Many relationship with Comments
+
 ## `Retailers`
 
 Column Name | Data Type | Details
 ----------- | --------- | -------
 `id` | integer | not null, primary key
+`user_id` | integer | not null, foreign key
 `name` | string | not null
 `description` | text | not null
 `city` | string | not null
 `state` | string | not null
 `created_at` | timestamp | not null, default = CURRENT_TIMESTAMP
 `updated_at` | timestamp | not null, default = CURRENT_TIMESTAMP
+
+* Column `user_id` references Users table
+
+* Retailers have a Many to One relationship with Users
+* Retailers have a Many to Many relationshiop with Users through Retailer Ratings
 
 ## `Retailer_Images`
 
