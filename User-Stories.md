@@ -130,7 +130,7 @@
     * **Then** I will see errors that notify me of which fields are missing.
 
 ## Read
-### As an authorized user, I want to be able to be able to read all posts, so that I can find new ideas.
+### As an user, I want to be able to be able to read all posts, so that I can find new ideas.
 ### Questions
 
 * What routes will show all the posts?
@@ -138,17 +138,39 @@
 
 ### Acceptance Criteria
 
+1. **Given** that I am a user,
+    * **When** I am on the home page or a community's page,
+    * **Then** I will see the corresponding posts.
+
 ## Update
 ### As an authorized user, I want to be able to be able to update my posts, so that I can share my updated ideas with everyone else.
 ### Questions
 
 * How will users update their posts?
+    * Users will have access to an Edit button on their posts' pages that renders a form in a modal.
 * What fields will be required?
+    * The form will require that the title field and either a body or one or more images be filled.
 * What other fields should be available?
+    * While the form will only require either a body or one or more images, a user can opt to have both.
 * Where should the user be redirected upon a successful form submission and form update?
+    * The user will stay on the current page, the edit modal will close, and the post will have updated to match the changes specified in the form.
 * What will happen if the form submission doesn't meet the requirements?
+    * The form will render errors notifying the user of the missing field(s), the modal will not close, and the page will not change to match the current changes.
 
 ### Acceptance Criteria
+
+1. **Given** that I am an authenticated user,
+    * **When** I am on a post's page that I created,
+    * **Then** I will see an Edit button.
+2. **Given** that I am an authenticated user,
+    * **When** I click on an Edit button for one of my posts,
+    * **Then** I will see a form similar to the Create Post form with the fields filled out to match the previous state of my post.
+3. **Given** that I am an authenticated user,
+    * **When** I submit the form with valid fields,
+    * **Then** I will be shown my updated post.
+4. **Given** that I am an authenticated user,
+    * **When** I submit the form without valid fields,
+    * **Then** I will be shown errors in the form notifying me of the invalid inputs in my form.
 
 ## Delete
 ### As an authorized user, I want to be able to be able to delete my posts, so that I can reflect my current ideas with everyone else.
