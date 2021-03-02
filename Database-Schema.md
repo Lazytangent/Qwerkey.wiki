@@ -16,7 +16,13 @@ Column Name | Data Type | Details
 * Users have a Many to Many relationship with Posts through Comments
 * Users have a One to Many relationship with Comments
 * Users have a Many to Many relationship with Comments through Comment Ratings
+* Users have a One to Many relationship with Comment Ratings
 * Users have a Many to Many relationship with Posts through Post Ratings
+* Users have a One to Many relationship with Post Ratings
+* Users have a Many to Many relationship with Comments through Saved Comments
+* Users have a One to Many relationship with Saved Comments
+* Users have a Many to Many relationship with Posts through Saved Posts
+* Users have a One to Many relationship with Saved Posts
 * Users have a One to Many relationship with Retailers
 * Users have a Many to Many relationship with Retailers through Retailer Ratings
 * Users have a Many to Many relationship with other Users through Messages
@@ -43,6 +49,8 @@ Column Name | Data Type | Details
 * Posts have a One to Many relationship with Comments
 * Posts have a Many to Many relationship with Users through Post Ratings
 * Posts have a One to Many relationship with Post Ratings
+* Posts have a Many to Many relationship with Users through Saved Posts
+* Posts have a One to Many relationship with Saved Posts
 * Posts have a One to Many relationship with Post Images
 * Posts have a Many to One relationship with Communities
 * Posts have a Many to Many relationship with Tags through Post Tags
@@ -119,6 +127,20 @@ Column Name | Data Type | Details
 
 * Communities have a Many to Many relationship with Posts
 
+## `Saved_Posts`
+
+Column Name | Data Type | Details
+----------- | --------- | -------
+`id` | integer | not null, primary key
+`user_id` | integer | not null, foreign key
+`post_id` | integer | not null, foreign key
+
+* Column `user_id` references Users table
+* Column `post_id` references Posts table
+
+* Saved Posts have a Many to One relationship with Users
+* Saved Posts have a Many to One relationship with Posts
+
 ## `Comments`
 
 Column Name | Data Type | Details
@@ -139,6 +161,8 @@ Column Name | Data Type | Details
 * Comments have a Many to One relationship with Posts
 * Comments have a Many to Many relationship with Users through Comment Ratings
 * Comments have a One to Many relationship with Comment Ratings
+* Comments have a Many to Many relationship with Users through Saved Comments
+* Comments have a One to Many relationship with Saved Comments
 * Comments have a Many to One relationship with Parent Types
 
 ## `Comment_Ratings`
@@ -166,6 +190,20 @@ Column Name | Data Type | Details
 `name` | string | not null
 
 * Parent Types have a One to Many relationship with Comments
+
+## `Saved_Comments`
+
+Column Name | Data Type | Details
+----------- | --------- | -------
+`id` | integer | not null, primary key
+`user_id` | integer | not null, foreign key
+`comment_id` | integer | not null, foreign key
+
+* Column `user_id` references Users table
+* Column `comment_id` references Comments table
+
+* Saved Comments have a Many to One relationship with Users
+* Saved Comments have a Many to One relationship with Comments
 
 ## `Retailers`
 
