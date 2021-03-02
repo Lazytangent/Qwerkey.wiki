@@ -55,19 +55,19 @@
 
 ### Acceptance Criteria
 
-## Create
+## Read
 ### As an unauthorized user, I want to be able to create an account, so that I can use the application's services.
 ### Questions
 
 ### Acceptance Criteria
 
-## Create
+## Update
 ### As an unauthorized user, I want to be able to create an account, so that I can use the application's services.
 ### Questions
 
 ### Acceptance Criteria
 
-## Create
+## Delete
 ### As an unauthorized user, I want to be able to create an account, so that I can use the application's services.
 ### Questions
 
@@ -80,19 +80,19 @@
 
 ### Acceptance Criteria
 
-## Create
+## Read
 ### As an unauthorized user, I want to be able to create an account, so that I can use the application's services.
 ### Questions
 
 ### Acceptance Criteria
 
-## Create
+## Update
 ### As an unauthorized user, I want to be able to create an account, so that I can use the application's services.
 ### Questions
 
 ### Acceptance Criteria
 
-## Create
+## Delete
 ### As an unauthorized user, I want to be able to create an account, so that I can use the application's services.
 ### Questions
 
@@ -115,19 +115,19 @@
 
 ### Acceptance Criteria
 
-## Create
+## Read
 ### As an unauthorized user, I want to be able to create an account, so that I can use the application's services.
 ### Questions
 
 ### Acceptance Criteria
 
-## Create
+## Update
 ### As an unauthorized user, I want to be able to create an account, so that I can use the application's services.
 ### Questions
 
 ### Acceptance Criteria
 
-## Create
+## Delete
 ### As an unauthorized user, I want to be able to create an account, so that I can use the application's services.
 ### Questions
 
@@ -140,19 +140,19 @@
 
 ### Acceptance Criteria
 
-## Create
+## Read
 ### As an unauthorized user, I want to be able to create an account, so that I can use the application's services.
 ### Questions
 
 ### Acceptance Criteria
 
-## Create
+## Update
 ### As an unauthorized user, I want to be able to create an account, so that I can use the application's services.
 ### Questions
 
 ### Acceptance Criteria
 
-## Create
+## Delete
 ### As an unauthorized user, I want to be able to create an account, so that I can use the application's services.
 ### Questions
 
@@ -165,19 +165,19 @@
 
 ### Acceptance Criteria
 
-## Create
+## Read
 ### As an unauthorized user, I want to be able to create an account, so that I can use the application's services.
 ### Questions
 
 ### Acceptance Criteria
 
-## Create
+## Update
 ### As an unauthorized user, I want to be able to create an account, so that I can use the application's services.
 ### Questions
 
 ### Acceptance Criteria
 
-## Create
+## Delete
 ### As an unauthorized user, I want to be able to create an account, so that I can use the application's services.
 ### Questions
 
@@ -190,19 +190,19 @@
 
 ### Acceptance Criteria
 
-## Create
+## Read
 ### As an unauthorized user, I want to be able to create an account, so that I can use the application's services.
 ### Questions
 
 ### Acceptance Criteria
 
-## Create
+## Update
 ### As an unauthorized user, I want to be able to create an account, so that I can use the application's services.
 ### Questions
 
 ### Acceptance Criteria
 
-## Create
+## Delete
 ### As an unauthorized user, I want to be able to create an account, so that I can use the application's services.
 ### Questions
 
@@ -215,19 +215,19 @@
 
 ### Acceptance Criteria
 
-## Create
+## Read
 ### As an unauthorized user, I want to be able to create an account, so that I can use the application's services.
 ### Questions
 
 ### Acceptance Criteria
 
-## Create
+## Update
 ### As an unauthorized user, I want to be able to create an account, so that I can use the application's services.
 ### Questions
 
 ### Acceptance Criteria
 
-## Create
+## Delete
 ### As an unauthorized user, I want to be able to create an account, so that I can use the application's services.
 ### Questions
 
@@ -240,19 +240,19 @@
 
 ### Acceptance Criteria
 
-## Create
+## Read
 ### As an unauthorized user, I want to be able to create an account, so that I can use the application's services.
 ### Questions
 
 ### Acceptance Criteria
 
-## Create
+## Update
 ### As an unauthorized user, I want to be able to create an account, so that I can use the application's services.
 ### Questions
 
 ### Acceptance Criteria
 
-## Create
+## Delete
 ### As an unauthorized user, I want to be able to create an account, so that I can use the application's services.
 ### Questions
 
@@ -265,19 +265,19 @@
 
 ### Acceptance Criteria
 
-## Create
+## Read
 ### As an unauthorized user, I want to be able to create an account, so that I can use the application's services.
 ### Questions
 
 ### Acceptance Criteria
 
-## Create
+## Update
 ### As an unauthorized user, I want to be able to create an account, so that I can use the application's services.
 ### Questions
 
 ### Acceptance Criteria
 
-## Create
+## Delete
 ### As an unauthorized user, I want to be able to create an account, so that I can use the application's services.
 ### Questions
 
