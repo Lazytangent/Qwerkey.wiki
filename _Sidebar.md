@@ -35,7 +35,27 @@
 <details open>
 <summary><b>[[User Stories]]</b></summary>
 
-* [Register]()
+* [Register](https://github.com/Lazytangent/Qwerkey/wiki/User-Stories#register)
+* [Login](https://github.com/Lazytangent/Qwerkey/wiki/User-Stories#login)
+* [Logout](https://github.com/Lazytangent/Qwerkey/wiki/User-Stories#logout)
+* [Demo User](https://github.com/Lazytangent/Qwerkey/wiki/User-Stories#demo-user)
+* [Posts](https://github.com/Lazytangent/Qwerkey/wiki/User-Stories#posts)
+* [Comments](https://github.com/Lazytangent/Qwerkey/wiki/User-Stories#comments)
+* [Retailers](https://github.com/Lazytangent/Qwerkey/wiki/User-Stories#retailers)
+* [Search](https://github.com/Lazytangent/Qwerkey/wiki/User-Stories#search)
+
+<details close>
+<summary><b><a href="https://github.com/Lazytangent/Qwerkey/wiki/User-Stories#bonus">Bonus User Stories</a></b></summary>
+
+* [Communities](https://github.com/Lazytangent/Qwerkey/wiki/User-Stories#communities)
+* [Tags](https://github.com/Lazytangent/Qwerkey/wiki/User-Stories#tags)
+* [Post Ratings](https://github.com/Lazytangent/Qwerkey/wiki/User-Stories#post-ratings)
+* [Comment Ratings](https://github.com/Lazytangent/Qwerkey/wiki/User-Stories#comment-ratings)
+* [Meetups](https://github.com/Lazytangent/Qwerkey/wiki/User-Stories#meetups)
+* [Messages](https://github.com/Lazytangent/Qwerkey/wiki/User-Stories#messages)
+* [Retailers](https://github.com/Lazytangent/Qwerkey/wiki/User-Stories#retailers)
+
+</details>
 
 </details>
 
