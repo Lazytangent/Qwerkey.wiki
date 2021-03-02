@@ -35,6 +35,9 @@ Column Name | Data Type | Details
 `created_at` | timestamp | not null, default = CURRENT_TIMESTAMP
 `updated_at` | timestamp | not null, default = CURRENT_TIMESTAMP
 
+* Column `user_id` references Users table
+* Column `community_id` references Communities table
+
 * Posts have a Many to One relationship with Users
 * Posts have a Many to Many relationship with Users through Comments
 * Posts have a One to Many relationship with Comments
@@ -55,6 +58,10 @@ Column Name | Data Type | Details
 `created_at` | timestamp | not null, default = CURRENT_TIMESTAMP
 `updated_at` | timestamp | not null, default = CURRENT_TIMESTAMP
 
+* Column `post_id` references Posts table
+
+* Post Images have a Many to One relationship with Posts
+
 ## `Post_Ratings`
 
 Column Name | Data Type | Details
@@ -66,6 +73,12 @@ Column Name | Data Type | Details
 `created_at` | timestamp | not null, default = CURRENT_TIMESTAMP
 `updated_at` | timestamp | not null, default = CURRENT_TIMESTAMP
 
+* Column `user_id` references Users table
+* Column `post_id` references Posts table
+
+* Post Ratings have a Many to One relationship with Users
+* Post Ratings have a Many to One relationship with Posts
+
 ## `Post_Tags`
 
 Column Name | Data Type | Details
@@ -75,6 +88,12 @@ Column Name | Data Type | Details
 `tag_id` | integer | not null, foreign key
 `created_at` | timestamp | not null, default = CURRENT_TIMESTAMP
 `updated_at` | timestamp | not null, default = CURRENT_TIMESTAMP
+
+* Column `post_id` references Posts table
+* Column `tag_id` references Tags table
+
+* Post Tags have a Many to One relationship with Posts
+* Post Tags have a Many to One relationship with Tags
 
 ## `Tags`
 
