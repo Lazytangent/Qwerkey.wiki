@@ -113,7 +113,7 @@
 * What other fields will be available?
     * While the form will only require either a body or one or more images, a user can opt to have both.
 * Where should the user be redirected upon a successful form submission and post creation?
-    * The user will be redirected to the new post's page at `/posts/:postId`.
+    * The user will be redirected to the new post's page at `/q/:communityName/:postId`.
 * What will happen if the form submission doesn't meet the requirements?
     * The form will render errors notifying the user of the missing field(s).
 
@@ -122,12 +122,19 @@
 1. **Given** that I am an authenticated user,
     * **When** I am on any page,
     * **Then** I will be able to click a button `Create a Post` in the navbar which will show a form for creating a new post.
+2. **Given** that I am an authenticated user,
+    * **When** I submit the form with a title and a body or images,
+    * **Then** I will be redirected to the new post's page at `/q/:communityName/:postId`.
+3. **Given** that I am an authenticated user,
+    * **When** I submit a form with missing fields,
+    * **Then** I will see errors that notify me of which fields are missing.
 
 ## Read
 ### As an authorized user, I want to be able to be able to read all posts, so that I can find new ideas.
 ### Questions
 
 * What routes will show all the posts?
+    * Posts will be viewable on the home page and on the community page that the post belongs to.
 
 ### Acceptance Criteria
 
