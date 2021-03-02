@@ -59,7 +59,7 @@
 
 </details>
 
-<details open>
+<details close>
 <summary><b>[[Database Schema]]</b></summary>
 
 * [Users](https://github.com/Lazytangent/Qwerkey/wiki/Database-Schema#users)
