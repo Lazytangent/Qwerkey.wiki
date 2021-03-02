@@ -4,11 +4,24 @@
 ### As an unauthorized user, I want to be able to create an account, so that I can use the application's services.
 ### Questions
 
+* Will the user enter a username and an email to signup?
+* Will we confirm their password during signup?
+* What routes should we use for signup?
+* Where should the user be redirected after signup?
+* What happens if the user with the username or email already exists?
+* What happens if the user enters the wrong password confirmation?
+
 ### Acceptance Criteria
 
 ## Login
 ### As an unauthorized user, I want to be able to login to the website via a form, so that I can create, read, updated, and delete content from my account.
 ### Questions
+
+* How will the user login?
+* What fields will be required to login?
+* What routes should we use for login?
+* Where should a user be redirected after logging in?
+* What happens if the authentication fails?
 
 ### Acceptance Criteria
 
@@ -16,11 +29,18 @@
 ### As an authorized user, I want to be able to logout of the website, so that I can hide my account information and privileges from the rest of the users on this device.
 ### Questions
 
+* How will a user logout?
+* Where should the user be redirected after logging out?
+
 ### Acceptance Criteria
 
 ## Demo User
 ### As an unauthorized user, I want to be able to demo the functionality of Qwerkey with a Demo User account, so that I can access and use Qwerkey without having to create an account or log in with a preexisting account,
 ### Questions
+
+* Where can a user login as a Demo User?
+* What functionality should the Demo User be able to accomplish?
+* What functionality should be restricted for real users only?
 
 ### Acceptance Criteria
 
@@ -30,11 +50,19 @@
 ### As an authorized user, I want to be able to be able to create new posts, so that I can share my ideas with everyone else.
 ### Questions
 
+* How will users create new posts?
+* What fields will be required?
+* What other fields will be available?
+* Where should the user be redirected upon a successful form submission and post creation?
+* What will happen if the form submission doesn't meet the requirements?
+
 ### Acceptance Criteria
 
 ## Read
 ### As an authorized user, I want to be able to be able to read all posts, so that I can find new ideas.
 ### Questions
+
+* What routes will show all the posts?
 
 ### Acceptance Criteria
 
@@ -42,11 +70,21 @@
 ### As an authorized user, I want to be able to be able to update my posts, so that I can share my updated ideas with everyone else.
 ### Questions
 
+* How will users update their posts?
+* What fields will be required?
+* What other fields should be available?
+* Where should the user be redirected upon a successful form submission and form update?
+* What will happen if the form submission doesn't meet the requirements?
+
 ### Acceptance Criteria
 
 ## Delete
 ### As an authorized user, I want to be able to be able to delete my posts, so that I can reflect my current ideas with everyone else.
 ### Questions
+
+* How will users be able to delete their posts?
+* What will happen to the post after deletion?
+* What will happen to the comments on that post after deletion?
 
 ### Acceptance Criteria
 
@@ -56,11 +94,19 @@
 ### As an authorized user, I want to be able to be able to create new comments, so that I can share my ideas within the context of a post or another comment with everyone else.
 ### Questions
 
+* How will users create new comments?
+* What fields will be required?
+* What other fields will be available?
+* Where should the user be redirected upon a successful form submission and comment creation?
+* What will happen if the form submission doesn't meet the requirements?
+
 ### Acceptance Criteria
 
 ## Read
 ### As an authorized user, I want to be able to be able to read all comments, so that I can find new ideas.
 ### Questions
+
+* How will comments show up?
 
 ### Acceptance Criteria
 
@@ -68,11 +114,21 @@
 ### As an authorized user, I want to be able to be able to update my comments, so that I can share my updated ideas with everyone else.
 ### Questions
 
+* How will users update their comments?
+* What fields will be required?
+* What other fields will be available?
+* Where should the user be redirected upon a successful form submission and comment update?
+* What will happen if the form submission doesn't meet the requirements?
+
 ### Acceptance Criteria
 
 ## Delete
 ### As an authorized user, I want to be able to be able to delete my comments, so that I can reflect my current ideas with everyone else.
 ### Questions
+
+* How will users be able to delete their comments?
+* What will happen to the comment after deletion?
+* What will happen to the comments on that comment after deletion?
 
 ### Acceptance Criteria
 
@@ -82,11 +138,19 @@
 ### As an authorized user, I want to be able to be able to create new reviews about retailers, so that I can share my ideas with everyone else.
 ### Questions
 
+* How will users create new reviews?
+* What fields will be required?
+* What other fields will be available?
+* Where should the user be redirected upon a successful form submission and review creation?
+* What will happen if the form submission doesn't meet the requirements?
+
 ### Acceptance Criteria
 
 ## Read
 ### As an authorized user, I want to be able to be able to read all reviews about retailers, so that I can find new ideas.
 ### Questions
+
+* What page will show the reviews for a retailer?
 
 ### Acceptance Criteria
 
@@ -94,17 +158,31 @@
 ### As an authorized user, I want to be able to be able to update my reviews about retailers, so that I can share my updated ideas with everyone else.
 ### Questions
 
+* How will users update their reviews?
+* What fields will be required?
+* What other fields will be available?
+* Where should the user be redirected upon a successful form submission and review update?
+* What will happen if the form submission doesn't meet the requirements?
+
 ### Acceptance Criteria
 
 ## Delete
 ### As an authorized user, I want to be able to be able to delete my reviews about retailers, so that I can reflect my current ideas with everyone else.
 ### Questions
 
+* How will users be able to delete their reviews?
+* What will happen to the review after deletion?
+
 ### Acceptance Criteria
 
 # Search
 ### As an unauthorized user, I want to be able to create an account, so that I can use the application's services.
 ### Questions
+
+* How will users be able to search?
+* What fields will the search term be looking through?
+* How can users narrow their search?
+* Will there be a separate search results page?
 
 ### Acceptance Criteria
 
@@ -118,11 +196,19 @@
 ### As an authorized user, I want to be able to be able to create new communities, so that I can share my ideas with everyone else.
 ### Questions
 
+* How will users create new communities?
+* What fields will be required?
+* What other fields will be available?
+* Where should the user be redirected upon a successful form submission and community creation?
+* What will happen if the form submission doesn't meet the requirements?
+
 ### Acceptance Criteria
 
 ## Read
 ### As an authorized user, I want to be able to be able to read all communities, so that I can find new ideas.
 ### Questions
+
+* What route will show all communities?
 
 ### Acceptance Criteria
 
@@ -130,11 +216,21 @@
 ### As an authorized user, I want to be able to be able to update my communities, so that I can share my updated ideas with everyone else.
 ### Questions
 
+* How will users create new communities?
+* What fields will be required?
+* What other fields will be available?
+* Where should the user be redirected upon a successful form submission and community update?
+* What will happen if the form submission doesn't meet the requirements?
+
 ### Acceptance Criteria
 
 ## Delete
 ### As an authorized user, I want to be able to be able to delete my communities, so that I can reflect my current ideas with everyone else.
 ### Questions
+
+* How will users be able to delete their communities?
+* What will happen to that community?
+* What will happen to all posts in that community?
 
 ### Acceptance Criteria
 
