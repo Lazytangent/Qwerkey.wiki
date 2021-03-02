@@ -40,19 +40,42 @@
 ### Questions
 
 * How will the user login?
+    * The user will enter a username or email and their password to login.
 * What fields will be required to login?
+    * The user will be required to input at least one of either their email or username and their password.
 * What routes should we use for login?
+    * There will be no dedicated route for login; we will use a modal that is accessible through the navbar.
 * Where should a user be redirected after logging in?
+    * The user will be redirected to whatever page they came from.
 * What happens if the authentication fails?
+    * The user will be shown an error in the form notifying them that their provided credentials did not match.
 
 ### Acceptance Criteria
+
+1. **Given** that I'm a logged-out user and
+    * **When** I click on the Login button in the NavBar
+    * **Then** there will be a form with a "Username or Email" field, a password field, and a "Login" button to submit the form.
+2. **Given** that I'm a logged-out user and
+    * **When** I try to fill out the form with an invalid email/username and password combination and press Enter or press the "Login" button
+    * **Then** I will see an error message notifying me that `The provided credentials do not match. Please try again.`
+3. **Given** that I'm a logged-out user and
+    * **When** I try to fill out the form with a valid username/email and password combination and press Enter or press the "Login" button
+    * **Then** I will be redirected to whatever page I came from.
+4. **Given** that I'm a logged in user
+    * **When** I refresh my browser on any page
+    * **Then** I will still be logged in
+5. **Given** that I am a logged-out user
+    * **When** I try to navigate to any creation forms (post creation or comment creation)
+    * **Then** I will be redirected to the home page and be shown the "Login" modal.
 
 ## Logout
 ### As an authorized user, I want to be able to logout of the website, so that I can hide my account information and privileges from the rest of the users on this device.
 ### Questions
 
-* How will a user logout?
+* How will the user logout?
+    * The user will logout through a button in the navbar.
 * Where should the user be redirected after logging out?
+    * The user will be redirected to the home page.
 
 ### Acceptance Criteria
 
