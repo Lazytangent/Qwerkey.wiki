@@ -54,6 +54,7 @@ Column Name | Data Type | Details
 * Posts have a Many to One relationship with Communities
 * Posts have a Many to Many relationship with Tags through Post Tags
 * Posts have a One to Many relationship with Post Tags
+* Posts have a One to Many relationship with Threads
 
 ## `Post_Images`
 
@@ -142,17 +143,21 @@ Column Name | Data Type | Details
 ----------- | --------- | -------
 `id` | integer | not null, primary key
 `user_id` | integer | not null, foreign key
-`parent_id` | integer | not null, foreign key
-`parent_type_id` | integer | not null, foreign key
+`post_id` | integer | not null, foreign key
+`comment_id` | integer | not null, foreign key
+`thread_id` | integer | not null, foreign key
+`path` | ltree | not null
 `body` | text | not null
 `created_at` | timestamp | not null, default = CURRENT_TIMESTAMP
 `updated_at` | timestamp | not null, default = CURRENT_TIMESTAMP
 
 * Column `user_id` references Users table
-* Column `parent_id` references Comments table or Posts table
-* Column `parent_type_id` references Parent Types table
+* Column `post_id` references Posts table
+* Column `comment_id` references Comments table
+* Column `thread_id` references Threads table
 * Comments have a Many to One relationship with Users
 * Comments have a Many to One relationship with Posts
+* Comments have a Many to One relationship with Threads
 * Comments have a Many to Many relationship with Users through Comment Ratings
 * Comments have a One to Many relationship with Comment Ratings
 * Comments have a Many to Many relationship with Users through Saved Comments
@@ -175,14 +180,16 @@ Column Name | Data Type | Details
 * Comment Ratings have a Many to One relationship with Users
 * Comment Ratings have a Many to One relationship with Comments
 
-## `Parent_Types`
+## `Threads`
 
 Column Name | Data Type | Details
 ----------- | --------- | -------
 `id` | integer | not null, primary key
-`name` | string | not null
+`post_id` | integer | not null, foreign key
 
-* Parent Types have a One to Many relationship with Comments
+* Column `post_id` references Posts table
+* Threads have a Many to One relationship with Posts
+* Threads have a One to Many relationship with Comments
 
 ## `Saved_Comments`
 
