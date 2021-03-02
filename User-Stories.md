@@ -107,12 +107,21 @@
 ### Questions
 
 * How will users create new posts?
+    * Logged in users will have access to a form accessible through the navbar.
 * What fields will be required?
+    * The form will require a `title` and either a `body` or one or more `images`.
 * What other fields will be available?
+    * While the form will only require either a body or one or more images, a user can opt to have both.
 * Where should the user be redirected upon a successful form submission and post creation?
+    * The user will be redirected to the new post's page at `/posts/:postId`.
 * What will happen if the form submission doesn't meet the requirements?
+    * The form will render errors notifying the user of the missing field(s).
 
 ### Acceptance Criteria
+
+1. **Given** that I am an authenticated user,
+    * **When** I am on any page,
+    * **Then** I will be able to click a button `Create a Post` in the navbar which will show a form for creating a new post.
 
 ## Read
 ### As an authorized user, I want to be able to be able to read all posts, so that I can find new ideas.
