@@ -44,6 +44,7 @@ Column Name | Data Type | Details
 * Column `user_id` references Users table
 * Column `community_id` references Communities table
 
+
 * Posts have a Many to One relationship with Users
 * Posts have a Many to Many relationship with Users through Comments
 * Posts have a One to Many relationship with Comments
