@@ -176,7 +176,7 @@
 ### Acceptance Criteria
 
 # Search
-### As an unauthorized user, I want to be able to create an account, so that I can use the application's services.
+### As an unauthorized user, I want to be able to search for content that may or may not exist on that app, so that I can try to find what I'm looking for.
 ### Questions
 
 * How will users be able to search?
@@ -216,7 +216,7 @@
 ### As an authorized user, I want to be able to be able to update my communities, so that I can share my updated ideas with everyone else.
 ### Questions
 
-* How will users create new communities?
+* How will users update new communities?
 * What fields will be required?
 * What other fields will be available?
 * Where should the user be redirected upon a successful form submission and community update?
@@ -240,11 +240,19 @@
 ### As an authorized user, I want to be able to be able to create new tags, so that I can share my ideas with everyone else.
 ### Questions
 
+* How will users create new tags?
+* What fields will be required?
+* What other fields will be available?
+* Where should the user be redirected upon a successful form submission and tag creation?
+* What will happen if the form submission doesn't meet the requirements?
+
 ### Acceptance Criteria
 
 ## Read
 ### As an authorized user, I want to be able to be able to read all tags, so that I can find new ideas.
 ### Questions
+
+* What routes will show all tags?
 
 ### Acceptance Criteria
 
@@ -252,11 +260,21 @@
 ### As an authorized user, I want to be able to be able to update my tags, so that I can share my updated ideas with everyone else.
 ### Questions
 
+* How will users update new tags?
+* What fields will be required?
+* What other fields will be available?
+* Where should the user be redirected upon a successful form submission and tag update?
+* What will happen if the form submission doesn't meet the requirements?
+
 ### Acceptance Criteria
 
 ## Delete
 ### As an authorized user, I want to be able to be able to delete my tags, so that I can reflect my current ideas with everyone else.
 ### Questions
+
+* How will users be able to delete their tags?
+* What will happen to that tag?
+* What will happen to all posts that have that tag?
 
 ### Acceptance Criteria
 
@@ -266,11 +284,19 @@
 ### As an authorized user, I want to be able to be able to create new ratings on posts, so that I can share my ideas with everyone else.
 ### Questions
 
+* How will users create new post ratings?
+* What fields will be required?
+* What other fields will be available?
+* Where should the user be redirected upon a successful form submission and post rating creation?
+* What will happen if the form submission doesn't meet the requirements?
+
 ### Acceptance Criteria
 
 ## Read
 ### As an authorized user, I want to be able to be able to read all ratings on posts, so that I can find new ideas.
 ### Questions
+
+* What route will show post ratings?
 
 ### Acceptance Criteria
 
@@ -278,11 +304,20 @@
 ### As an authorized user, I want to be able to be able to update my ratings on posts, so that I can share my updated ideas with everyone else.
 ### Questions
 
+* How will users update their post ratings?
+* What fields will be required?
+* What other fields will be available?
+* Where should the user be redirected upon a successful form submission and post rating update?
+* What will happen if the form submission doesn't meet the requirements?
+
 ### Acceptance Criteria
 
 ## Delete
 ### As an authorized user, I want to be able to be able to delete my ratings on posts, so that I can reflect my current ideas with everyone else.
 ### Questions
+
+* How will users delete their post ratings?
+* What will happen to that post rating?
 
 ### Acceptance Criteria
 
@@ -292,11 +327,19 @@
 ### As an authorized user, I want to be able to be able to create new ratings on comments, so that I can share my ideas with everyone else.
 ### Questions
 
+* How will users create new comment ratings?
+* What fields will be required?
+* What other fields will be available?
+* Where should the user be redirected upon a successful form submission and comment rating creation?
+* What will happen if the form submission doesn't meet the requirements?
+
 ### Acceptance Criteria
 
 ## Read
 ### As an authorized user, I want to be able to be able to read all ratings on comments, so that I can find new ideas.
 ### Questions
+
+* What route will show all comment ratings?
 
 ### Acceptance Criteria
 
@@ -304,11 +347,20 @@
 ### As an authorized user, I want to be able to be able to update my ratings on comments, so that I can share my updated ideas with everyone else.
 ### Questions
 
+* How will users update their comment ratings?
+* What fields will be required?
+* What other fields will be available?
+* Where should the user be redirected upon a successful form submission and comment rating update?
+* What will happen if the form submission doesn't meet the requirements?
+
 ### Acceptance Criteria
 
 ## Delete
 ### As an authorized user, I want to be able to be able to delete my ratings on comments, so that I can reflect my current ideas with everyone else.
 ### Questions
+
+* How will users be able to delete their comment ratings?
+* What will happen to that comment rating?
 
 ### Acceptance Criteria
 
@@ -318,11 +370,19 @@
 ### As an authorized user, I want to be able to be able to create new meetups, so that I can share my ideas with everyone else.
 ### Questions
 
+* How will users create new meetups?
+* What fields will be required?
+* What other fields will be available?
+* Where should the user be redirected upon a successful form submission and meetup creation?
+* What will happen if the form submission doesn't meet the requirements?
+
 ### Acceptance Criteria
 
 ## Read
 ### As an authorized user, I want to be able to be able to read all meetups, so that I can find new ideas.
 ### Questions
+
+* What route will show meetups?
 
 ### Acceptance Criteria
 
@@ -330,11 +390,20 @@
 ### As an authorized user, I want to be able to be able to update my meetups, so that I can share my updated ideas with everyone else.
 ### Questions
 
+* How will users update their meetups?
+* What fields will be required?
+* What other fields will be available?
+* Where should the user be redirected upon a successful form submission and meetup update?
+* What will happen if the form submission doesn't meet the requirements?
+
 ### Acceptance Criteria
 
 ## Delete
 ### As an authorized user, I want to be able to be able to delete my meetups, so that I can reflect my current ideas with everyone else.
 ### Questions
+
+* How will users delete their meetups?
+* What will happen to that meetup?
 
 ### Acceptance Criteria
 
@@ -344,11 +413,19 @@
 ### As an authorized user, I want to be able to be able to create new messages, so that I can share my ideas with someone else.
 ### Questions
 
+* How will users create new messages?
+* What fields will be required?
+* What other fields will be available?
+* Where should the user be redirected upon a successful form submission and message creation?
+* What will happen if the form submission doesn't meet the requirements?
+
 ### Acceptance Criteria
 
 ## Read
 ### As an authorized user, I want to be able to be able to read all messages that I have sent or that have been sent to me, so that I can be updated.
 ### Questions
+
+* What routes will show messages?
 
 ### Acceptance Criteria
 
@@ -356,11 +433,20 @@
 ### As an authorized user, I want to be able to be able to update my messages, so that I can share my updated ideas with someone else.
 ### Questions
 
+* How will users update their messages?
+* What fields will be required?
+* What other fields will be available?
+* Where should the user be redirected upon a successful form submission and message update?
+* What will happen if the form submission doesn't meet the requirements?
+
 ### Acceptance Criteria
 
 ## Delete
 ### As an authorized user, I want to be able to be able to delete my messages, so that I can reflect my current ideas with someone else.
 ### Questions
+
+* How will users delete their messages?
+* What will happen to that message?
 
 ### Acceptance Criteria
 
@@ -370,11 +456,19 @@
 ### As an authorized user, I want to be able to be able to create new retailers, so that I can share my keyboards with everyone else.
 ### Questions
 
+* How will users create new retailers?
+* What fields will be required?
+* What other fields will be available?
+* Where should the user be redirected upon a successful form submission and retailer creation?
+* What will happen if the form submission doesn't meet the requirements?
+
 ### Acceptance Criteria
 
 ## Read
 ### As an authorized user, I want to be able to be able to read all retailers, so that I can find new places to shop.
 ### Questions
+
+* What routes will show retailers?
 
 ### Acceptance Criteria
 
@@ -382,11 +476,21 @@
 ### As an authorized user, I want to be able to be able to update my retailers, so that I can share my updated wares with everyone else.
 ### Questions
 
+* How will users update their retailers?
+* What fields will be required?
+* What other fields will be available?
+* Where should the user be redirected upon a successful form submission and retailer update?
+* What will happen if the form submission doesn't meet the requirements?
+
 ### Acceptance Criteria
 
 ## Delete
 ### As an authorized user, I want to be able to be able to delete my retailers, so that I can reflect my current state of affairs.
 ### Questions
+
+* How will users delete their retailers?
+* What will happen to that retailer?
+* What will happen to the retailer reviews associated to that retailer?
 
 ### Acceptance Criteria
 
