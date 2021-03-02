@@ -147,6 +147,7 @@ Column Name | Data Type | Details
 `comment_id` | integer | not null, foreign key
 `thread_id` | integer | not null, foreign key
 `path` | ltree | not null
+`level` | integer | not null
 `body` | text | not null
 `created_at` | timestamp | not null, default = CURRENT_TIMESTAMP
 `updated_at` | timestamp | not null, default = CURRENT_TIMESTAMP
