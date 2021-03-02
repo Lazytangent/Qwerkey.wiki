@@ -294,33 +294,61 @@
     * **When** I confirm 'No' on the delete confirmation modal,
     * **Then** I will see the modal close and I will remain on the current post's page.
 
-# Retailer Reviews
+# Retailer Ratings
 
 ## Create
-### As an authorized user, I want to be able to be able to create new reviews about retailers, so that I can share my ideas with everyone else.
+### As an authorized user, I want to be able to be able to create new ratings about retailers, so that I can share my ideas with everyone else.
 ### Questions
 
-* How will users create new reviews?
+* How will users create new ratings?
+    * Users can create ratings about retailers on the retailer's page.
 * What fields will be required?
+    * Only a rating will be required.
 * What other fields will be available?
-* Where should the user be redirected upon a successful form submission and review creation?
+    * No other fields will be available.
+* Where should the user be redirected upon a successful form submission and rating creation?
+    * The user will stay on the retailer's page and see that their rating has been created.
 * What will happen if the form submission doesn't meet the requirements?
+    * The form will render the errors notifying the user that their submission doesn't meet the requirements.
 
 ### Acceptance Criteria
+
+1. **Given** that I am an authenticated user,
+    * **When** I am on a retailer's page that has my ratings
+    * **Then** I will see an Edit button by my review.
+2. **Given** that I am an authenticated user,
+    * **When** I click on the Edit button
+    * **Then** I will see a Modal pop up allowing me to update my rating.
+3. **Given** that I am an authenticated user,
+    * **When** I submit the Edit Rating form with a valid rating
+    * **Then** I will see my updated rating on the retailer's page.
+4. **Given** that I am an authenticated user,
+    * **When** I submit the Edit Rating form with an invalid rating
+    * **Then** I will see errors notifying me that my submission doesn't meet the requirements.
 
 ## Read
-### As an authorized user, I want to be able to be able to read all reviews about retailers, so that I can find new ideas.
+### As an authorized user, I want to be able to be able to read all ratings about retailers, so that I can find new ideas.
 ### Questions
 
-* What page will show the reviews for a retailer?
+* What page will show the ratings for a retailer?
+    * The retailer's page will show all the ratings of that retailer.
+    * The retailers page will show all the retailers and their average rating.
 
 ### Acceptance Criteria
 
+1. **Given** that I am a user,
+    * **When** I am on a retailer's page
+    * **Then** I will see the ratings for the retailer.
+2. **Given** that I am a user,
+    * **When** I am on the retailers page
+    * **Then** I will see the retailers with their average rating.
+
 ## Update
-### As an authorized user, I want to be able to be able to update my reviews about retailers, so that I can share my updated ideas with everyone else.
+### As an authorized user, I want to be able to be able to update my ratings about retailers, so that I can share my updated ideas with everyone else.
 ### Questions
 
-* How will users update their reviews?
+* How will users update their ratings?
+    * Users will be able to update
 * What fields will be required?
 * What other fields will be available?
 * Where should the user be redirected upon a successful form submission and review update?
@@ -329,10 +357,10 @@
 ### Acceptance Criteria
 
 ## Delete
-### As an authorized user, I want to be able to be able to delete my reviews about retailers, so that I can reflect my current ideas with everyone else.
+### As an authorized user, I want to be able to be able to delete my ratings about retailers, so that I can reflect my current ideas with everyone else.
 ### Questions
 
-* How will users be able to delete their reviews?
+* How will users be able to delete their ratings?
 * What will happen to the review after deletion?
 
 ### Acceptance Criteria
