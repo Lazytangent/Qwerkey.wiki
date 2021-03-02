@@ -12,6 +12,17 @@ Column Name | Data Type | Details
 `hashed_password` | string | not null
 `created_at` | string | not null, default = CURRENT_TIMESTAMP
 
+* Users have a One to Many relationship with Posts
+* Users have a Many to Many relationship with Posts through Comments
+* Users have a One to Many relationship with Comments
+* Users have a Many to Many relationship with Comments through Comment Ratings
+* Users have a Many to Many relationship with Posts through Post Ratings
+* Users have a One to Many relationship with Retailers
+* Users have a Many to Many relationship with Retailers through Retailer Ratings
+* Users have a Many to Many relationship with other Users through Messages
+* Users have a One to Many relationship with Messages
+* Users have a One to Many relationship with Meetups
+
 ## `Posts`
 
 Column Name | Data Type | Details
@@ -23,6 +34,16 @@ Column Name | Data Type | Details
 `body` | text | nullable
 `created_at` | timestamp | not null, default = CURRENT_TIMESTAMP
 `updated_at` | timestamp | not null, default = CURRENT_TIMESTAMP
+
+* Posts have a Many to One relationship with Users
+* Posts have a Many to Many relationship with Users through Comments
+* Posts have a One to Many relationship with Comments
+* Posts have a Many to Many relationship with Users through Post Ratings
+* Posts have a One to Many relationship with Post Ratings
+* Posts have a One to Many relationship with Post Images
+* Posts have a Many to One relationship with Communities
+* Posts have a Many to Many relationship with Tags through Post Tags
+* Posts have a One to Many relationship with Post Tags
 
 ## `Post_Images`
 
