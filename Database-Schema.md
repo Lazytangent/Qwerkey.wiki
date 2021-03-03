@@ -50,13 +50,13 @@ Column Name | Data Type | Details
 * Posts have a One to Many relationship with Post Ratings
 * Posts have a Many to Many relationship with Users through Saved Posts
 * Posts have a One to Many relationship with Saved Posts
-* Posts have a One to Many relationship with Post Images
+* Posts have a One to Many relationship with Posts Images
 * Posts have a Many to One relationship with Communities
 * Posts have a Many to Many relationship with Tags through Post Tags
 * Posts have a One to Many relationship with Post Tags
 * Posts have a One to Many relationship with Threads
 
-## `Post_Images`
+## `Posts_Images`
 
 Column Name | Data Type | Details
 ----------- | --------- | -------
@@ -67,7 +67,7 @@ Column Name | Data Type | Details
 `updated_at` | timestamp | not null, default = CURRENT_TIMESTAMP
 
 * Column `post_id` references Posts table
-* Post Images have a Many to One relationship with Posts
+* Posts Images have a Many to One relationship with Posts
 
 ## `Post_Ratings`
 
