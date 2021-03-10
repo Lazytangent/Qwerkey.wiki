@@ -1,7 +1,7 @@
 Welcome to the Qwerkey wiki!
 
 <p align="center">
-    <img src="" alt="Logo" />
+    <img src="./logo.png" alt="Logo" />
 </p>
 
 ## What is Qwerkey?
