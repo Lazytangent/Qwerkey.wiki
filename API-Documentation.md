@@ -25,6 +25,14 @@ Returns the new user object if the user provided all the required information to
 ## Posts Routes
 
 #### `GET /api/posts`
+
+Returns either the first 20 posts or the 20 posts on the page specified in the query string.
+
+Possible query parameters are:
+
+* `page`
+* `community_name`
+
 #### `POST /api/posts`
 #### `GET /api/posts/<int:post_id>`
 #### `PUT /api/posts/<int:post_id>`
