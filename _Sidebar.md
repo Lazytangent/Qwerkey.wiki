@@ -88,3 +88,13 @@
 <summary><b>[[Frontend Routes]]</b></summary>
 
 </details>
+
+<details open>
+<summary><b>[[React Components]]</b></summary>
+
+</details>
+
+<details open>
+<summary><b>[[Redux Store Tree]]</b></summary>
+
+</details>
