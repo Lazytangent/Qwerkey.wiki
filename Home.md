@@ -27,3 +27,11 @@ This is the documentation for the API routes that return JSON and that will be u
 ## [[Frontend Routes]]
 
 This is the documentation for the Frontend routes that will return an HTML page that the user can interact with.
+
+## [[React Components]]
+
+This is the documentation listing the React Components used in this project.
+
+## [[Redux Store Tree]]
+
+This is the documentation listing the Redux Store Tree used in this project.
